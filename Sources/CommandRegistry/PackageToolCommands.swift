@@ -242,7 +242,7 @@ public struct WgetCommand: TerminalCommand {
 // MARK: - Node.js (Real JavaScriptCore Runtime)
 
 public struct NodeCommand: TerminalCommand {
-    public let name: String
+    public let name = "node"
     public let summary = "Execute JavaScript via Apple JavaScriptCore"
     public let usage = "node [-e code] [script.js]"
 

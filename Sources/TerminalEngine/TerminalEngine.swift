@@ -237,7 +237,7 @@ public final class TerminalEngine: ObservableObject {
         }
         context.onOpenEditor = onOpenEditor
         context.onKillProcess = { [weak self] targetPID in
-            guard let self else { return false }
+            guard self != nil else { return false }
             if targetPID == pid {
                 token.cancel()
                 return true

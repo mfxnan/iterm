@@ -70,7 +70,7 @@ public struct MacOSWindowHeader: View {
                     }
                     Button {
                         withAnimation(.easeInOut(duration: 0.18)) {
-                            sessionManager.createSession()
+                            _ = sessionManager.createSession()
                         }
                     } label: {
                         Image(systemName: "plus")

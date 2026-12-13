@@ -26,6 +26,11 @@ jobs:
       - name: Run Core Unit Tests (macOS)
         run: swift test
 
+      - name: Generate Xcode Project with XcodeGen
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
       - name: Build iTerm.app (Release, Unsigned iOS)
         run: |
           xcodebuild build \
